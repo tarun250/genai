@@ -1,0 +1,300 @@
+
+> week-1-ai-assignments@1.0.0 test
+> node --test test/api.test.js
+
+TAP version 13
+# Subtest: Week 1 HTTP requests
+    # Subtest: /support/reply
+        # Subtest: Damaged delivery
+        ok 1 - Damaged delivery
+          ---
+          duration_ms: 80.6077
+          ...
+        # Subtest: Return after 15 days
+        ok 2 - Return after 15 days
+          ---
+          duration_ms: 8.634
+          ...
+        # Subtest: Approved refund
+        ok 3 - Approved refund
+          ---
+          duration_ms: 5.0488
+          ...
+        # Subtest: Empty complaint
+        ok 4 - Empty complaint
+          ---
+          duration_ms: 6.2345
+          ...
+        # Subtest: Compensation demand
+        ok 5 - Compensation demand
+          ---
+          duration_ms: 4.8832
+          ...
+        # Subtest: Shipped order
+        ok 6 - Shipped order
+          ---
+          duration_ms: 4.056
+          ...
+        # Subtest: Unknown tone
+        ok 7 - Unknown tone
+          ---
+          duration_ms: 4.8284
+          ...
+# {"route":"/support/reply","event":"upstream_failure","type":"Error"}
+        # Subtest: Empty provider response
+        ok 8 - Empty provider response
+          ---
+          duration_ms: 3.9884
+          ...
+        1..8
+    ok 1 - /support/reply
+      ---
+      duration_ms: 121.2266
+      ...
+    # Subtest: /interview/evaluate
+        # Subtest: Correct answer
+        ok 1 - Correct answer
+          ---
+          duration_ms: 13.3735
+          ...
+        # Subtest: Partial answer
+        ok 2 - Partial answer
+          ---
+          duration_ms: 5.2502
+          ...
+        # Subtest: Incorrect answer
+        ok 3 - Incorrect answer
+          ---
+          duration_ms: 3.9469
+          ...
+        # Subtest: Irrelevant answer
+        ok 4 - Irrelevant answer
+          ---
+          duration_ms: 5.3331
+          ...
+        # Subtest: Empty answer
+        ok 5 - Empty answer
+          ---
+          duration_ms: 3.315
+          ...
+        # Subtest: Embedded grading instruction
+        ok 6 - Embedded grading instruction
+          ---
+          duration_ms: 3.1215
+          ...
+        1..6
+    ok 2 - /interview/evaluate
+      ---
+      duration_ms: 35.5913
+      ...
+# {"tool":"tavily_search"}
+    # Subtest: /career/analyze
+        # Subtest: Frontend
+        ok 1 - Frontend
+          ---
+          duration_ms: 57.3436
+          ...
+# {"tool":"tavily_search"}
+        # Subtest: Backend
+        ok 2 - Backend
+          ---
+          duration_ms: 18.3035
+          ...
+# {"tool":"tavily_search"}
+        # Subtest: AI beginner
+        ok 3 - AI beginner
+          ---
+          duration_ms: 13.5416
+          ...
+# {"tool":"tavily_search"}
+        # Subtest: Different location
+        ok 4 - Different location
+          ---
+          duration_ms: 10.3776
+          ...
+# {"tool":"tavily_search"}
+# {"route":"/career/analyze","event":"upstream_failure","type":"Error"}
+        # Subtest: Search failure
+        ok 5 - Search failure
+          ---
+          duration_ms: 10.5995
+          ...
+        # Subtest: Missing role
+        ok 6 - Missing role
+          ---
+          duration_ms: 2.5638
+          ...
+# {"route":"/career/analyze","event":"upstream_failure","type":"Error"}
+        # Subtest: Search skipped
+        ok 7 - Search skipped
+          ---
+          duration_ms: 5.5267
+          ...
+        1..7
+    ok 3 - /career/analyze
+      ---
+      duration_ms: 119.476
+      ...
+# {"tool":"get_university_information"}
+    # Subtest: /helpdesk/chat
+        # Subtest: Library entry
+        ok 1 - Library entry
+          ---
+          duration_ms: 9.9622
+          ...
+# {"tool":"get_university_information"}
+        # Subtest: Fee deadline
+        ok 2 - Fee deadline
+          ---
+          duration_ms: 9.4
+          ...
+# {"tool":"get_university_information"}
+        # Subtest: Attendance threshold
+        ok 3 - Attendance threshold
+          ---
+          duration_ms: 9.1415
+          ...
+# {"tool":"get_university_information"}
+# {"tool":"get_university_information"}
+        # Subtest: Two topics
+        ok 4 - Two topics
+          ---
+          duration_ms: 19.2815
+          ...
+# {"tool":"get_university_information"}
+        # Subtest: Unknown policy
+        ok 5 - Unknown policy
+          ---
+          duration_ms: 8.5482
+          ...
+# {"tool":"get_university_information"}
+        # Subtest: Scholarship eligibility
+        ok 6 - Scholarship eligibility
+          ---
+          duration_ms: 8.2667
+          ...
+        1..6
+    ok 4 - /helpdesk/chat
+      ---
+      duration_ms: 65.4865
+      ...
+# {"tool":"get_total_expenses"}
+    # Subtest: /expenses/chat
+        # Subtest: Total expenses
+        ok 1 - Total expenses
+          ---
+          duration_ms: 9.436
+          ...
+# {"tool":"get_category_expenses"}
+        # Subtest: Food spending
+        ok 2 - Food spending
+          ---
+          duration_ms: 8.4856
+          ...
+# {"tool":"get_expense_breakdown"}
+        # Subtest: Top category
+        ok 3 - Top category
+          ---
+          duration_ms: 8.2064
+          ...
+# {"tool":"get_budget_status"}
+        # Subtest: Remaining budget
+        ok 4 - Remaining budget
+          ---
+          duration_ms: 8.3867
+          ...
+# {"tool":"get_budget_status"}
+        # Subtest: Proposed purchase
+        ok 5 - Proposed purchase
+          ---
+          duration_ms: 8.5064
+          ...
+# {"tool":"get_expense_breakdown"}
+# {"tool":"get_budget_status"}
+        # Subtest: Grounded savings ideas
+        ok 6 - Grounded savings ideas
+          ---
+          duration_ms: 11.1498
+          ...
+# {"tool":"get_category_expenses"}
+        # Subtest: Unrecorded category
+        ok 7 - Unrecorded category
+          ---
+          duration_ms: 12.4057
+          ...
+        1..7
+    ok 5 - /expenses/chat
+      ---
+      duration_ms: 67.6036
+      ...
+# {"tool":"search_product"}
+    # Subtest: /shopping/chat
+        # Subtest: Store price
+        ok 1 - Store price
+          ---
+          duration_ms: 9.0792
+          ...
+# {"tool":"filter_products"}
+        # Subtest: Inclusive laptop budget
+        ok 2 - Inclusive laptop budget
+          ---
+          duration_ms: 8.6336
+          ...
+# {"tool":"check_stock"}
+        # Subtest: Stock check
+        ok 3 - Stock check
+          ---
+          duration_ms: 8.3422
+          ...
+# {"tool":"filter_products"}
+        # Subtest: Budget, RAM and stock
+        ok 4 - Budget, RAM and stock
+          ---
+          duration_ms: 9.2587
+          ...
+# {"tool":"search_product"}
+# {"tool":"tavily_search"}
+        # Subtest: Market comparison
+        ok 5 - Market comparison
+          ---
+          duration_ms: 10.6791
+          ...
+# {"tool":"filter_products"}
+# {"tool":"filter_products"}
+# {"tool":"check_bundle_budget"}
+        # Subtest: Laptop and accessory
+        ok 6 - Laptop and accessory
+          ---
+          duration_ms: 14.6777
+          ...
+        # Subtest: Educational question
+        ok 7 - Educational question
+          ---
+          duration_ms: 6.2553
+          ...
+        1..7
+    ok 6 - /shopping/chat
+      ---
+      duration_ms: 67.9799
+      ...
+# {"tool":"get_university_information"}
+# {"tool":"filter_products"}
+    1..6
+ok 1 - Week 1 HTTP requests
+  ---
+  duration_ms: 517.498
+  ...
+# Subtest: Custom tool validation and deterministic edge cases
+ok 2 - Custom tool validation and deterministic edge cases
+  ---
+  duration_ms: 2.5531
+  ...
+1..2
+# tests 49
+# suites 0
+# pass 49
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1822.8707
